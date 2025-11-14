@@ -1,0 +1,12 @@
+apiVersion: v1
+#what kind of yaml ur writing with
+kind: Namespace
+#what u want to name what ur doing
+metadata:
+  name: nimc-app
+  #define the label, what that is ref in code
+  labels:
+    name: nimc-app
+    enviroment: production
+    #this provision the server that applicatn can seat
+    app: nimc-login-app
